@@ -1,0 +1,5 @@
+.env
+__pycache__/
+user_config.json
+output/*.md
+output/*/
